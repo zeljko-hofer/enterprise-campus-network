@@ -1,0 +1,539 @@
+! DSW2 - show running-config, Packet Tracer 9.0 lab (enterprise-campus-network)
+! Sanitized: passwords, secrets, RADIUS key and SNMP community replaced with <...>.
+!
+version 16.3.2
+service timestamps log datetime msec
+no service timestamps debug datetime msec
+service password-encryption
+!
+hostname DSW2
+!
+logging userinfo
+!
+no profinet
+enable secret 5 <removed>
+!
+!
+!
+!
+!
+aaa new-model
+!
+aaa authentication login default group radius local
+!
+!
+!
+!
+!
+!
+!
+ip cef
+ip routing
+!
+no ipv6 cef
+!
+!
+!
+username <user> privilege 15 secret 5 <removed>
+!
+!
+lldp run
+!
+!
+!
+!
+!
+!
+!
+!
+!
+ip ssh version 2
+ip ssh time-out 60
+no ip domain-lookup
+ip domain-name enterprise.example
+!
+!
+vtp mode transparent
+!
+spanning-tree mode rapid-pvst
+spanning-tree portfast default
+spanning-tree portfast bpduguard default
+spanning-tree vlan 20,30 priority 24576
+spanning-tree vlan 10,40,99,999 priority 28672
+!
+!
+!
+!
+!
+!
+vlan 10
+ name OFFICE
+!
+vlan 20
+ name IT
+!
+vlan 30
+ name SERVERS
+!
+vlan 40
+ name GUEST
+!
+vlan 99
+ name MANAGEMENT-HQ
+!
+vlan 800
+ name UNUSED
+!
+vlan 999
+ name NATIVE
+!
+interface Port-channel1
+ switchport trunk native vlan 999
+ switchport trunk allowed vlan 10,20,30,40,99,999
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface GigabitEthernet1/0/1
+ description TO-R-EDGE-HQ
+ no switchport
+ ip address 10.0.0.14 255.255.255.252
+ ip ospf network point-to-point
+ ip ospf priority 1
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet1/0/2
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/3
+ switchport trunk native vlan 999
+ switchport trunk allowed vlan 10,20,30,40,99,999
+ switchport mode trunk
+ switchport nonegotiate
+ channel-group 1 mode active
+!
+interface GigabitEthernet1/0/4
+ switchport trunk native vlan 999
+ switchport trunk allowed vlan 10,20,30,40,99,999
+ switchport mode trunk
+ switchport nonegotiate
+ channel-group 1 mode active
+!
+interface GigabitEthernet1/0/5
+ switchport trunk native vlan 999
+ switchport trunk allowed vlan 10,20,40,99,999
+ switchport mode trunk
+ switchport nonegotiate
+ spanning-tree guard root
+!
+interface GigabitEthernet1/0/6
+ switchport trunk native vlan 999
+ switchport trunk allowed vlan 20,30,99,999
+ switchport mode trunk
+ switchport nonegotiate
+ spanning-tree guard root
+!
+interface GigabitEthernet1/0/7
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/8
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/9
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/10
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/11
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/12
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/13
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/14
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/15
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/16
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/17
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/18
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/19
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/20
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/21
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/22
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/23
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/0/24
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ shutdown
+!
+interface GigabitEthernet1/1/1
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ shutdown
+!
+interface GigabitEthernet1/1/2
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ shutdown
+!
+interface GigabitEthernet1/1/3
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ shutdown
+!
+interface GigabitEthernet1/1/4
+ switchport access vlan 800
+ switchport mode access
+ switchport nonegotiate
+ shutdown
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan10
+ description GW-OFFICE
+ mac-address 0060.5c81.9001
+ ip address 192.168.10.3 255.255.255.192
+ ip helper-address 10.10.10.10
+ ip access-group OFFICE-IN in
+ ! ^ not saved by Packet Tracer on SVIs - applied from configs/apply-after-opening.txt
+ standby version 2
+ standby 10 ip 192.168.10.1
+ standby 10 timers 1 3
+ ! ^ not saved by Packet Tracer - applied from configs/apply-after-opening.txt
+ standby 10 preempt
+!
+interface Vlan20
+ description GW-IT
+ mac-address 0060.5c81.9002
+ ip address 192.168.20.3 255.255.255.224
+ ip helper-address 10.10.10.10
+ ip access-group IT-IN in
+ ! ^ not saved by Packet Tracer on SVIs - applied from configs/apply-after-opening.txt
+ standby version 2
+ standby 20 ip 192.168.20.1
+ standby 20 timers 1 3
+ ! ^ not saved by Packet Tracer - applied from configs/apply-after-opening.txt
+ standby 20 priority 110
+ standby 20 preempt
+!
+interface Vlan30
+ description GW-SERVERS
+ mac-address 0060.5c81.9003
+ ip address 192.168.30.3 255.255.255.240
+ ip access-group SERVERS-IN in
+ ! ^ not saved by Packet Tracer on SVIs - applied from configs/apply-after-opening.txt
+ standby version 2
+ standby 30 ip 192.168.30.1
+ standby 30 timers 1 3
+ ! ^ not saved by Packet Tracer - applied from configs/apply-after-opening.txt
+ standby 30 priority 110
+ standby 30 preempt
+!
+interface Vlan40
+ description GW-GUEST
+ mac-address 0060.5c81.9004
+ ip address 192.168.40.3 255.255.255.192
+ ip helper-address 10.10.10.10
+ ip access-group GUEST-IN in
+ ! ^ not saved by Packet Tracer on SVIs - applied from configs/apply-after-opening.txt
+ standby version 2
+ standby 40 ip 192.168.40.1
+ standby 40 timers 1 3
+ ! ^ not saved by Packet Tracer - applied from configs/apply-after-opening.txt
+ standby 40 preempt
+!
+interface Vlan99
+ description GW-MANAGEMENT-HQ
+ mac-address 0060.5c81.9005
+ ip address 192.168.99.3 255.255.255.240
+ ip access-group MGMT-IN in
+ ! ^ not saved by Packet Tracer on SVIs - applied from configs/apply-after-opening.txt
+ standby version 2
+ standby 99 ip 192.168.99.1
+ standby 99 timers 1 3
+ ! ^ not saved by Packet Tracer - applied from configs/apply-after-opening.txt
+ standby 99 preempt
+!
+router ospf 1
+ router-id 4.4.4.4
+ log-adjacency-changes
+ passive-interface default
+ no passive-interface GigabitEthernet1/0/1
+ auto-cost reference-bandwidth 100000
+ network 192.168.10.0 0.0.0.63 area 0
+ network 192.168.20.0 0.0.0.31 area 0
+ network 192.168.30.0 0.0.0.15 area 0
+ network 192.168.40.0 0.0.0.63 area 0
+ network 192.168.99.0 0.0.0.15 area 0
+ network 10.0.0.12 0.0.0.3 area 0
+!
+ip classless
+!
+ip flow-export version 9
+!
+!
+ip access-list standard VTY-MGMT
+ permit 192.168.20.0 0.0.0.31
+ deny any
+ip access-list extended GUEST-IN
+ remark --- control plane: DHCP and HSRP ---
+ permit udp any eq bootpc any eq bootps
+ permit udp 192.168.40.0 0.0.0.63 host 224.0.0.102 eq 1985
+ remark --- DNS only to PUBLIC-DNS ---
+ permit udp 192.168.40.0 0.0.0.63 host 198.51.100.53 eq domain
+ remark --- no internal networks ---
+ deny ip 192.168.40.0 0.0.0.63 10.0.0.0 0.255.255.255
+ deny ip 192.168.40.0 0.0.0.63 172.16.0.0 0.15.255.255
+ deny ip 192.168.40.0 0.0.0.63 192.168.0.0 0.0.255.255
+ remark --- web to the Internet ---
+ permit tcp 192.168.40.0 0.0.0.63 any eq www
+ permit tcp 192.168.40.0 0.0.0.63 any eq 443
+ deny ip any any
+ip access-list extended OFFICE-IN
+ remark --- control plane: DHCP and HSRP ---
+ permit udp any eq bootpc any eq bootps
+ permit udp 192.168.10.0 0.0.0.63 host 224.0.0.102 eq 1985
+ remark --- internal services ---
+ permit udp 192.168.10.0 0.0.0.63 host 192.168.30.4 eq domain
+ permit tcp 192.168.10.0 0.0.0.63 host 192.168.30.4 eq domain
+ permit tcp 192.168.10.0 0.0.0.63 host 192.168.100.4 eq www
+ permit tcp 192.168.10.0 0.0.0.63 host 192.168.100.4 eq 443
+ permit tcp 192.168.10.0 0.0.0.63 host 192.168.100.5 eq smtp
+ permit tcp 192.168.10.0 0.0.0.63 host 192.168.100.5 eq pop3
+ remark --- troubleshooting: ping the gateway, answer IT ---
+ permit icmp 192.168.10.0 0.0.0.63 host 192.168.10.1 echo
+ permit icmp 192.168.10.0 0.0.0.63 192.168.20.0 0.0.0.31 echo-reply
+ remark --- no other internal networks ---
+ deny ip any 10.0.0.0 0.255.255.255
+ deny ip any 172.16.0.0 0.15.255.255
+ deny ip any 192.168.0.0 0.0.255.255
+ remark --- Internet ---
+ permit ip 192.168.10.0 0.0.0.63 any
+ deny ip any any
+ip access-list extended IT-IN
+ remark --- control plane: DHCP and HSRP ---
+ permit udp any eq bootpc any eq bootps
+ permit udp 192.168.20.0 0.0.0.31 host 224.0.0.102 eq 1985
+ remark --- internal services ---
+ permit udp 192.168.20.0 0.0.0.31 host 192.168.30.4 eq domain
+ permit tcp 192.168.20.0 0.0.0.31 host 192.168.30.4 eq domain
+ permit tcp 192.168.20.0 0.0.0.31 host 192.168.100.4 eq www
+ permit tcp 192.168.20.0 0.0.0.31 host 192.168.100.4 eq 443
+ permit tcp 192.168.20.0 0.0.0.31 host 192.168.100.5 eq smtp
+ permit tcp 192.168.20.0 0.0.0.31 host 192.168.100.5 eq pop3
+ remark --- management of network devices: SSH ---
+ permit tcp 192.168.20.0 0.0.0.31 192.168.99.0 0.0.0.15 eq 22
+ permit tcp 192.168.20.0 0.0.0.31 host 10.10.10.10 eq 22
+ permit tcp 192.168.20.0 0.0.0.31 192.168.199.0 0.0.0.7 eq 22
+ remark --- server administration: SSH, RDP ---
+ permit tcp 192.168.20.0 0.0.0.31 192.168.30.0 0.0.0.15 eq 22
+ permit tcp 192.168.20.0 0.0.0.31 192.168.30.0 0.0.0.15 eq 3389
+ permit tcp 192.168.20.0 0.0.0.31 192.168.100.0 0.0.0.15 eq 22
+ permit tcp 192.168.20.0 0.0.0.31 192.168.100.0 0.0.0.15 eq 3389
+ remark --- troubleshooting ---
+ permit icmp 192.168.20.0 0.0.0.31 any echo
+ remark --- no other internal networks ---
+ deny ip any 10.0.0.0 0.255.255.255
+ deny ip any 172.16.0.0 0.15.255.255
+ deny ip any 192.168.0.0 0.0.255.255
+ remark --- Internet ---
+ permit ip 192.168.20.0 0.0.0.31 any
+ deny ip any any
+ip access-list extended SERVERS-IN
+ remark --- control plane: HSRP ---
+ permit udp 192.168.30.0 0.0.0.15 host 224.0.0.102 eq 1985
+ remark --- SRV-DNS: answers and forwarder ---
+ permit udp host 192.168.30.4 eq domain any
+ permit tcp host 192.168.30.4 eq domain any
+ permit udp host 192.168.30.4 any eq domain
+ permit tcp host 192.168.30.4 any eq domain
+ remark --- SRV-NTP: answers and upstream ---
+ permit udp host 192.168.30.5 eq 123 any
+ permit udp host 192.168.30.5 any eq 123
+ remark --- SRV-AAA: RADIUS answers ---
+ permit udp host 192.168.30.7 eq 1645 any
+ permit udp host 192.168.30.7 eq 1646 any
+ remark --- SRV-TFTP: data to network devices ---
+ permit udp host 192.168.30.8 192.168.99.0 0.0.0.15
+ permit udp host 192.168.30.8 192.168.199.0 0.0.0.7
+ permit udp host 192.168.30.8 10.0.0.0 0.0.0.31
+ permit udp host 192.168.30.8 192.168.30.2 0.0.0.1
+ remark --- SRV-SNMP: polls network devices ---
+ permit udp host 192.168.30.9 192.168.99.0 0.0.0.15 eq snmp
+ permit udp host 192.168.30.9 192.168.199.0 0.0.0.7 eq snmp
+ permit udp host 192.168.30.9 10.0.0.0 0.0.0.31 eq snmp
+ permit udp host 192.168.30.9 host 10.10.10.10 eq snmp
+ permit udp host 192.168.30.9 192.168.30.2 0.0.0.1 eq snmp
+ remark --- replies to IT administration ---
+ permit tcp 192.168.30.0 0.0.0.15 eq 22 192.168.20.0 0.0.0.31
+ permit tcp 192.168.30.0 0.0.0.15 eq 3389 192.168.20.0 0.0.0.31
+ permit icmp 192.168.30.0 0.0.0.15 192.168.20.0 0.0.0.31 echo-reply
+ deny ip any any
+ip access-list extended MGMT-IN
+ remark --- control plane: HSRP ---
+ permit udp 192.168.99.0 0.0.0.15 host 224.0.0.102 eq 1985
+ remark --- services used by network devices ---
+ permit udp 192.168.99.0 0.0.0.15 host 192.168.30.5 eq 123
+ permit udp 192.168.99.0 0.0.0.15 host 192.168.30.6 eq 514
+ permit udp 192.168.99.0 0.0.0.15 host 192.168.30.7 eq 1645
+ permit udp 192.168.99.0 0.0.0.15 host 192.168.30.7 eq 1646
+ permit udp 192.168.99.0 0.0.0.15 host 192.168.30.8
+ remark --- replies to management ---
+ permit udp 192.168.99.0 0.0.0.15 eq snmp host 192.168.30.9
+ permit tcp 192.168.99.0 0.0.0.15 eq 22 192.168.20.0 0.0.0.31
+ permit icmp 192.168.99.0 0.0.0.15 192.168.20.0 0.0.0.31 echo-reply
+ remark --- IT administration of the DSWs, routed in by the peer DSW ---
+ permit tcp 192.168.20.0 0.0.0.31 192.168.99.2 0.0.0.1 eq 22
+ permit icmp 192.168.20.0 0.0.0.31 192.168.99.2 0.0.0.1 echo
+ deny ip any any
+!
+!
+radius server 192.168.30.7
+ address ipv4 192.168.30.7 auth-port 1645
+ key <key>
+!
+!
+snmp-server community <community> RO
+!
+logging 192.168.30.6
+line con 0
+ transport output ssh
+ login authentication default
+!
+line aux 0
+!
+line vty 0 4
+ access-class VTY-MGMT in
+ login authentication default
+ transport input ssh
+line vty 5 15
+ access-class VTY-MGMT in
+ login authentication default
+ transport input ssh
+!
+!
+!
+ntp server 192.168.30.5
+!
+end

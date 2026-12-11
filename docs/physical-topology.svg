@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="840" viewBox="0 0 1560 840">
+<style>text{font-family:Arial,Helvetica,sans-serif}.t{font-size:13px;font-weight:bold}.m{font-size:11px}.p{font-size:10.5px;fill:#2C2C2A}.r rect{fill:#EEEDFE;stroke:#534AB7}.r .t{fill:#3C3489}.r .m{fill:#534AB7}.s rect{fill:#E1F5EE;stroke:#0F6E56}.s .t{fill:#085041}.s .m{fill:#0F6E56}.g rect{fill:#F1EFE8;stroke:#5F5E5A}.g .t{fill:#2C2C2A}.g .m{fill:#5F5E5A}.d rect{fill:#FAECE7;stroke:#993C1D}.d .t{fill:#712B13}.d .m{fill:#993C1D}</style>
+<rect width="1560" height="840" fill="#fff"/>
+<rect x="20" y="130" width="1260" height="680" rx="14" fill="none" stroke="#B4B2A9" stroke-dasharray="6 4"/><text class="t" x="36" y="152" fill="#444441">HQ campus</text>
+<rect x="1300" y="130" width="240" height="490" rx="14" fill="none" stroke="#B4B2A9" stroke-dasharray="6 4"/><text class="t" x="1316" y="152" fill="#444441">Branch</text>
+<rect x="232" y="140" width="136" height="140" rx="10" fill="none" stroke="#D85A30" stroke-dasharray="4 3"/><text class="m" x="242" y="296" fill="#993C1D">DMZ – VLAN 100</text>
+<line x1="620" y1="175" x2="620" y2="85" stroke="#444441" stroke-width="1.4" stroke-dasharray="7 4"/>
+<line x1="686" y1="191" x2="1354" y2="191" stroke="#E24B4A" stroke-width="2"/>
+<line x1="686" y1="209" x2="1354" y2="209" stroke="#E24B4A" stroke-width="2" stroke-dasharray="8 4"/>
+<line x1="554" y1="195" x2="356" y2="179" stroke="#444441" stroke-width="1.4"/>
+<line x1="554" y1="209" x2="356" y2="237" stroke="#444441" stroke-width="1.4"/>
+<line x1="592" y1="225" x2="458" y2="345" stroke="#444441" stroke-width="1.4"/>
+<line x1="654" y1="225" x2="816" y2="345" stroke="#444441" stroke-width="1.4"/>
+<line x1="496" y1="362" x2="784" y2="362" stroke="#444441" stroke-width="1.4" stroke-dasharray="7 4"/>
+<line x1="496" y1="378" x2="784" y2="378" stroke="#444441" stroke-width="1.4" stroke-dasharray="7 4"/>
+<line x1="413" y1="395" x2="317" y2="535" stroke="#444441" stroke-width="1.4" stroke-dasharray="7 4"/>
+<line x1="488" y1="395" x2="812" y2="535" stroke="#444441" stroke-width="1.4" stroke-dasharray="7 4"/>
+<line x1="784" y1="393" x2="366" y2="537" stroke="#444441" stroke-width="1.4" stroke-dasharray="7 4"/>
+<line x1="853" y1="395" x2="867" y2="535" stroke="#444441" stroke-width="1.4" stroke-dasharray="7 4"/>
+<line x1="1420" y1="225" x2="1420" y2="345" stroke="#444441" stroke-width="1.4"/>
+<line x1="1420" y1="395" x2="1420" y2="535" stroke="#444441" stroke-width="1.4"/>
+<line x1="274" y1="585" x2="116" y2="735" stroke="#444441" stroke-width="1.4"/>
+<line x1="291" y1="585" x2="239" y2="735" stroke="#444441" stroke-width="1.4"/>
+<line x1="309" y1="585" x2="361" y2="735" stroke="#444441" stroke-width="1.4"/>
+<line x1="826" y1="585" x2="564" y2="735" stroke="#444441" stroke-width="1.4"/>
+<line x1="841" y1="585" x2="665" y2="735" stroke="#444441" stroke-width="1.4"/>
+<line x1="855" y1="585" x2="767" y2="735" stroke="#444441" stroke-width="1.4"/>
+<line x1="870" y1="585" x2="868" y2="735" stroke="#444441" stroke-width="1.4"/>
+<line x1="884" y1="585" x2="970" y2="735" stroke="#444441" stroke-width="1.4"/>
+<line x1="899" y1="585" x2="1071" y2="735" stroke="#444441" stroke-width="1.4"/>
+<line x1="913" y1="585" x2="1173" y2="735" stroke="#444441" stroke-width="1.4"/>
+<line x1="554" y1="60" x2="456" y2="60" stroke="#444441" stroke-width="1.4"/>
+<g class="g"><rect x="554.0" y="35.0" width="132" height="50" rx="7" stroke-width="0.9"/><text class="t" x="620" y="57" text-anchor="middle">ISP</text><text class="m" x="620" y="74" text-anchor="middle">2911</text></g>
+<g class="g"><rect x="344.0" y="35.0" width="112" height="50" rx="7" stroke-width="0.9"/><text class="t" x="400" y="57" text-anchor="middle">PUBLIC-DNS</text><text class="m" x="400" y="74" text-anchor="middle">Server-PT</text></g>
+<g class="d"><rect x="244.0" y="150.0" width="112" height="50" rx="7" stroke-width="0.9"/><text class="t" x="300" y="172" text-anchor="middle">SRV-WEB</text><text class="m" x="300" y="189" text-anchor="middle">Server-PT</text></g>
+<g class="d"><rect x="244.0" y="220.0" width="112" height="50" rx="7" stroke-width="0.9"/><text class="t" x="300" y="242" text-anchor="middle">SRV-MAIL</text><text class="m" x="300" y="259" text-anchor="middle">Server-PT</text></g>
+<g class="r"><rect x="554.0" y="175.0" width="132" height="50" rx="7" stroke-width="0.9"/><text class="t" x="620" y="197" text-anchor="middle">R-EDGE-HQ</text><text class="m" x="620" y="214" text-anchor="middle">2911</text></g>
+<g class="r"><rect x="1354.0" y="175.0" width="132" height="50" rx="7" stroke-width="0.9"/><text class="t" x="1420" y="197" text-anchor="middle">R-BRANCH</text><text class="m" x="1420" y="214" text-anchor="middle">2911</text></g>
+<g class="s"><rect x="364.0" y="345.0" width="132" height="50" rx="7" stroke-width="0.9"/><text class="t" x="430" y="367" text-anchor="middle">DSW1</text><text class="m" x="430" y="384" text-anchor="middle">3650-24PS</text></g>
+<g class="s"><rect x="784.0" y="345.0" width="132" height="50" rx="7" stroke-width="0.9"/><text class="t" x="850" y="367" text-anchor="middle">DSW2</text><text class="m" x="850" y="384" text-anchor="middle">3650-24PS</text></g>
+<g class="s"><rect x="1354.0" y="345.0" width="132" height="50" rx="7" stroke-width="0.9"/><text class="t" x="1420" y="367" text-anchor="middle">SW-BRANCH</text><text class="m" x="1420" y="384" text-anchor="middle">2960-24TT</text></g>
+<g class="s"><rect x="234.0" y="535.0" width="132" height="50" rx="7" stroke-width="0.9"/><text class="t" x="300" y="557" text-anchor="middle">ASW1</text><text class="m" x="300" y="574" text-anchor="middle">2960-24TT</text></g>
+<g class="s"><rect x="804.0" y="535.0" width="132" height="50" rx="7" stroke-width="0.9"/><text class="t" x="870" y="557" text-anchor="middle">ASW2</text><text class="m" x="870" y="574" text-anchor="middle">2960-24TT</text></g>
+<g class="g"><rect x="1354.0" y="535.0" width="132" height="50" rx="7" stroke-width="0.9"/><text class="t" x="1420" y="557" text-anchor="middle">PC-BRANCH1</text><text class="m" x="1420" y="574" text-anchor="middle">PC-PT</text></g>
+<g class="g"><rect x="28.0" y="735.0" width="124" height="50" rx="7" stroke-width="0.9"/><text class="t" x="90" y="757" text-anchor="middle">PC-OFFICE1</text><text class="m" x="90" y="774" text-anchor="middle">PC-PT</text></g>
+<g class="g"><rect x="168.0" y="735.0" width="124" height="50" rx="7" stroke-width="0.9"/><text class="t" x="230" y="757" text-anchor="middle">PC-IT1</text><text class="m" x="230" y="774" text-anchor="middle">PC-PT</text></g>
+<g class="g"><rect x="308.0" y="735.0" width="124" height="50" rx="7" stroke-width="0.9"/><text class="t" x="370" y="757" text-anchor="middle">LAPTOP-GUEST</text><text class="m" x="370" y="774" text-anchor="middle">Laptop-PT</text></g>
+<g class="g"><rect x="467.0" y="735.0" width="106" height="50" rx="7" stroke-width="0.9"/><text class="t" x="520" y="757" text-anchor="middle">PC-IT2</text><text class="m" x="520" y="774" text-anchor="middle">PC-PT</text></g>
+<g class="g"><rect x="583.0" y="735.0" width="106" height="50" rx="7" stroke-width="0.9"/><text class="t" x="636" y="757" text-anchor="middle">SRV-DNS</text><text class="m" x="636" y="774" text-anchor="middle">Server-PT</text></g>
+<g class="g"><rect x="699.0" y="735.0" width="106" height="50" rx="7" stroke-width="0.9"/><text class="t" x="752" y="757" text-anchor="middle">SRV-NTP</text><text class="m" x="752" y="774" text-anchor="middle">Server-PT</text></g>
+<g class="g"><rect x="815.0" y="735.0" width="106" height="50" rx="7" stroke-width="0.9"/><text class="t" x="868" y="757" text-anchor="middle">SRV-SYSLOG</text><text class="m" x="868" y="774" text-anchor="middle">Server-PT</text></g>
+<g class="g"><rect x="931.0" y="735.0" width="106" height="50" rx="7" stroke-width="0.9"/><text class="t" x="984" y="757" text-anchor="middle">SRV-AAA</text><text class="m" x="984" y="774" text-anchor="middle">Server-PT</text></g>
+<g class="g"><rect x="1047.0" y="735.0" width="106" height="50" rx="7" stroke-width="0.9"/><text class="t" x="1100" y="757" text-anchor="middle">SRV-TFTP</text><text class="m" x="1100" y="774" text-anchor="middle">Server-PT</text></g>
+<g class="g"><rect x="1163.0" y="735.0" width="106" height="50" rx="7" stroke-width="0.9"/><text class="t" x="1216" y="757" text-anchor="middle">SRV-SNMP</text><text class="m" x="1216" y="774" text-anchor="middle">Server-PT</text></g>
+<rect x="600" y="149" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="620" y="160" text-anchor="middle">Gi0/0</text>
+<rect x="600" y="95" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="620" y="106" text-anchor="middle">Gi0/0</text>
+<rect x="785" y="183" width="70" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="820" y="194" text-anchor="middle">S0/3/0 DCE</text>
+<rect x="1198" y="183" width="45" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="1220" y="194" text-anchor="middle">S0/3/0</text>
+<rect x="785" y="201" width="70" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="820" y="212" text-anchor="middle">S0/3/1 DCE</text>
+<rect x="1198" y="201" width="45" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="1220" y="212" text-anchor="middle">S0/3/1</text>
+<rect x="386" y="176" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="411" y="187" text-anchor="middle">Fa0/2/0</text>
+<rect x="386" y="221" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="411" y="233" text-anchor="middle">Fa0/2/1</text>
+<rect x="546" y="241" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="565" y="252" text-anchor="middle">Gi0/1</text>
+<rect x="459" y="313" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="485" y="324" text-anchor="middle">Gi1/0/1</text>
+<rect x="667" y="241" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="686" y="252" text-anchor="middle">Gi0/2</text>
+<rect x="758" y="313" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="784" y="324" text-anchor="middle">Gi1/0/1</text>
+<rect x="528" y="354" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="554" y="366" text-anchor="middle">Gi1/0/3</text>
+<rect x="701" y="354" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="726" y="366" text-anchor="middle">Gi1/0/3</text>
+<rect x="528" y="370" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="554" y="382" text-anchor="middle">Gi1/0/4</text>
+<rect x="701" y="370" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="726" y="382" text-anchor="middle">Gi1/0/4</text>
+<rect x="368" y="415" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="394" y="426" text-anchor="middle">Gi1/0/5</text>
+<rect x="317" y="499" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="336" y="510" text-anchor="middle">Gi0/1</text>
+<rect x="527" y="415" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="553" y="426" text-anchor="middle">Gi1/0/6</text>
+<rect x="728" y="499" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="747" y="510" text-anchor="middle">Gi0/1</text>
+<rect x="675" y="414" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="700" y="425" text-anchor="middle">Gi1/0/5</text>
+<rect x="430" y="500" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="450" y="512" text-anchor="middle">Gi0/2</text>
+<rect x="830" y="415" width="51" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="856" y="426" text-anchor="middle">Gi1/0/6</text>
+<rect x="845" y="499" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="864" y="510" text-anchor="middle">Gi0/2</text>
+<rect x="1400" y="241" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="1420" y="252" text-anchor="middle">Gi0/0</text>
+<rect x="1400" y="313" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="1420" y="324" text-anchor="middle">Gi0/1</text>
+<rect x="1400" y="488" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="1420" y="499" text-anchor="middle">Fa0/1</text>
+<rect x="141" y="685" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="160" y="696" text-anchor="middle">Fa0/1</text>
+<rect x="234" y="685" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="253" y="696" text-anchor="middle">Fa0/2</text>
+<rect x="327" y="685" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="347" y="696" text-anchor="middle">Fa0/3</text>
+<rect x="618" y="685" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="637" y="696" text-anchor="middle">Fa0/1</text>
+<rect x="695" y="685" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="714" y="696" text-anchor="middle">Fa0/2</text>
+<rect x="772" y="685" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="792" y="696" text-anchor="middle">Fa0/3</text>
+<rect x="849" y="685" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="869" y="696" text-anchor="middle">Fa0/4</text>
+<rect x="926" y="685" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="946" y="696" text-anchor="middle">Fa0/5</text>
+<rect x="1003" y="685" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="1023" y="696" text-anchor="middle">Fa0/6</text>
+<rect x="1081" y="685" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="1100" y="696" text-anchor="middle">Fa0/7</text>
+<rect x="464" y="52" width="39" height="15" rx="3" fill="#fff" stroke="#D3D1C7" stroke-width="0.6"/><text class="p" x="483" y="64" text-anchor="middle">Gi0/2</text>
+<line x1="1310" y1="660" x2="1350" y2="660" stroke="#444441" stroke-width="1.6" /><text class="m" x="1360" y="664" fill="#444441">Straight-through</text>
+<line x1="1310" y1="686" x2="1350" y2="686" stroke="#444441" stroke-width="1.6" stroke-dasharray="7 4"/><text class="m" x="1360" y="690" fill="#444441">Cross-over</text>
+<line x1="1310" y1="712" x2="1350" y2="712" stroke="#E24B4A" stroke-width="1.6" /><text class="m" x="1360" y="716" fill="#444441">Serial DCE/DTE (backup dashed)</text>
+</svg>

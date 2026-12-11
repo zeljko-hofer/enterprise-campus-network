@@ -1,0 +1,398 @@
+! ASW2 - show running-config, Packet Tracer 9.0 lab (enterprise-campus-network)
+! Sanitized: passwords, secrets, RADIUS key and SNMP community replaced with <...>.
+!
+version 15.0
+service timestamps log datetime msec
+no service timestamps debug datetime msec
+service password-encryption
+!
+hostname ASW2
+!
+enable secret 5 <removed>
+!
+!
+!
+!
+!
+aaa new-model
+!
+aaa authentication login default group radius local
+!
+!
+!
+!
+ip ssh version 2
+ip ssh time-out 60
+no ip domain-lookup
+ip domain-name enterprise.example
+!
+username <user> secret 5 <removed>
+!
+vtp mode transparent
+!
+ip arp inspection vlan 20
+!
+ip dhcp snooping vlan 20,30
+no ip dhcp snooping information option
+ip dhcp snooping
+!
+lldp run
+!
+spanning-tree mode rapid-pvst
+spanning-tree portfast default
+spanning-tree portfast bpduguard default
+spanning-tree extend system-id
+!
+vlan 20
+ name IT
+!
+vlan 30
+ name SERVERS
+!
+vlan 99
+ name MANAGEMENT-HQ
+!
+vlan 800
+ name UNUSED
+!
+vlan 999
+ name NATIVE
+!
+interface FastEthernet0/1
+ description PC-IT2
+ switchport access vlan 20
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ switchport port-security mac-address sticky 000C.CF6B.B6E9
+ no cdp enable
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/2
+ description SRV-DNS
+ switchport access vlan 30
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ switchport port-security mac-address sticky 0030.F28C.4817
+ no cdp enable
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/3
+ description SRV-NTP
+ switchport access vlan 30
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ switchport port-security mac-address sticky 000A.41E9.6A3B
+ no cdp enable
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/4
+ description SRV-SYSLOG
+ switchport access vlan 30
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ switchport port-security mac-address sticky 0030.F268.3683
+ no cdp enable
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/5
+ description SRV-AAA
+ switchport access vlan 30
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ switchport port-security mac-address sticky 0009.7C2B.5323
+ no cdp enable
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/6
+ description SRV-TFTP
+ switchport access vlan 30
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ switchport port-security mac-address sticky 0005.5E08.622C
+ no cdp enable
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/7
+ description SRV-SNMP
+ switchport access vlan 30
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ switchport port-security mac-address sticky 0000.0CC2.DB00
+ no cdp enable
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/8
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/9
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/10
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/11
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/12
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/13
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/14
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/15
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/16
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/17
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/18
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/19
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/20
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/21
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/22
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/23
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface FastEthernet0/24
+ switchport access vlan 800
+ no lldp receive
+ no lldp transmit
+ switchport mode access
+ switchport nonegotiate
+ switchport port-security
+ switchport port-security mac-address sticky
+ no cdp enable
+ shutdown
+!
+interface GigabitEthernet0/1
+ switchport trunk native vlan 999
+ switchport trunk allowed vlan 20,30,99,999
+ ip arp inspection trust
+ ip dhcp snooping trust
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface GigabitEthernet0/2
+ switchport trunk native vlan 999
+ switchport trunk allowed vlan 20,30,99,999
+ ip arp inspection trust
+ ip dhcp snooping trust
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan99
+ description MGMT-ASW2
+ ip address 192.168.99.5 255.255.255.240
+!
+ip default-gateway 192.168.99.1
+!
+logging 192.168.30.6
+radius-server host 192.168.30.7 auth-port 1645 key <key>
+!
+!
+snmp-server community <community> RO
+!
+ip access-list standard VTY-MGMT
+ permit 192.168.20.0 0.0.0.31
+ deny any
+line con 0
+ login authentication default
+ transport output none
+!
+line vty 0 4
+ access-class VTY-MGMT in
+ login authentication default
+ transport input ssh
+line vty 5 15
+ access-class VTY-MGMT in
+ login authentication default
+ transport input ssh
+!
+!
+!
+ntp server 192.168.30.5
+!
+end
