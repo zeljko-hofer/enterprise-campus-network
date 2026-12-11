@@ -1938,7 +1938,7 @@ Before publishing, I compared the `show running-config` of all eight devices wit
 
 | # | From | Test | Result |
 |---|---|---|---|
-| G1–G6 | LAPTOP-GUEST | DHCP, public DNS, NAT, internal DNS, Internet ping, SRV-WEB by private address | ✅ see [GUEST-IN](#guest-in--vlan-40-dsw1-and-dsw2-interface-vlan-40-in) |
+| G1–G6 | LAPTOP-GUEST | DHCP, public DNS, NAT, internal DNS, Internet ping, SRV-WEB by private address | ✅ see [GUEST-IN](#guest-in--guest-vlan-40-dsw1-and-dsw2-interface-vlan-40-in) |
 | O1 | PC-OFFICE1 | `nslookup www.enterprise.example` | ✅ 192.168.100.4 (split DNS) |
 | O2 | PC-OFFICE1 | `http://www.enterprise.example` | ✅ page from SRV-WEB |
 | O3 | PC-OFFICE1 | `ping 198.51.100.1` | ✅ TTL 253 |
