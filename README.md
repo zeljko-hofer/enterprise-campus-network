@@ -7,7 +7,7 @@ A CCNA lab that puts everything together: one enterprise network (HQ + branch) d
 
 ## About this project
 
-I am a second-year cybersecurity student at Algebra Bernays University in Zagreb. Before IT I spent more than ten years in physical and corporate security, and my goal is to work as a SOC analyst. I passed the CCNA 200-301 in 2026, and this lab is what I built afterwards.
+I am a second-year cybersecurity student at Algebra Bernays University in Zagreb. Before IT I spent more than ten years in physical and corporate security, and my goal is to work as a network or systems engineer. I passed the CCNA 200-301 in 2026, and this lab is what I built afterwards.
 
 The CCNA courses and labs teach each topic on its own – VLANs in one lab, OSPF in another, ACLs in a third. In a real network they all depend on each other: an ACL on an SVI can break HSRP, a DHCP relay needs routing, a RADIUS server sees requests from addresses that depend on ECMP. I wanted one network where all the CCNA topics have to work **together**, and I wanted to look at it the way a defender would.
 
